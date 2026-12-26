@@ -8,23 +8,24 @@
 可用流量: 101373.0 GB https://sub.femboy.us.ci/?url=freenodes#tg#tg://webproxy?server=tg.noos.eu.cc&amp;secret=80664137832346567966628550109410
 可用流量: 1024.0 GB http://sub.158361.xyz:8080
 可用流量: 1111.0 GB https://knjc.cfd/api/v1/client/subscribe?token=136a9b549bc24d8f2a68fb9bd3b893e4
+可用流量: 1751.63 GB https://mc.jiedianxielou.workers.dev/api/v1/client/subscribe?token=22a82bc9a50b426b944bdeca4c4c2168
 可用流量: 179.31 GB https://mzyglc.xyz/api/v1/client/subscribe?token=8168d96fdc6b11666c2876070bb7a12b
-可用流量: 2139.28 GB https://mc.jiedianxielou.workers.dev/api/v1/client/subscribe?token=22a82bc9a50b426b944bdeca4c4c2168
 可用流量: 4.27 GB https://sub.harnesscom.com/sub/djMsMTQxOSwxNzkyNDM1NzA0.Qag6Z4rHzlMDHmbPm6HMxt74qHKkYKyrMJgDpzowuWs
 可用流量: 200.0 GB https://jsjc.cfd/api/v1/client/subscribe?token=06a911477d3b0db499f510c7e72d4840
 可用流量: 2048.0 GB https://api.valconfig.com/sub/?access_key=2e7ecfe5bc1d8a0bbc4366b3d699829e
-可用流量: 4565900.28 GB https://leviko-teraidery.ir:443/sub/6tWtlnGCY2P1DjZQTGao2nEDkcs3XqkvokZe
+可用流量: 227328.0 GB https://jikun.zmxoo.xyz/subapi?token=free_QXcbIakwz2zLmGb&amp;placeholder=2026.12.26UTC8
+可用流量: 4385495.54 GB https://leviko-teraidery.ir:443/sub/6tWtlnGCY2P1DjZQTGao2nEDkcs3XqkvokZe
 可用流量: 5.08 GB https://s361775d8f8.62960722.cc/UOhhFBXqmFd5KFnnrpSi5v02oWAQ/djEsNDU4NywxNzk1NzQ3NDQ5.Cl3HZhJypo-cRzahBScV9Xyqmc0cVAyj0LlIzCcj-Nw
 可用流量: 50.0 GB https://app.nextvpn.xyz/api/sub/b265ff5d5172a25b2f6eadbfac154e4991006054
 可用流量: 500.0 GB https://s0hjw1.doggygosubs.com:8443/api/v1/client/5d505ec3bed387c542fe37b4558dd927
 可用流量: 511.42 GB https://xn--9kqs1lo79d.cc/api/v1/chuixue?token=ca2a157a392883ad16f6fa763daa9c53
-可用流量: 73.65 GB https://api.baibaizy.cv/706e4a25c38bc9cf9113599a084f112e
+可用流量: 72.72 GB https://api.baibaizy.cv/706e4a25c38bc9cf9113599a084f112e
 可用流量: 707.0 GB https://yi2gmw3ns8.qinyues4.cc/a11e22865782df21f052be69c2148265
 可用流量: 8778.0 GB http://f.winniezz.top/raw/X6xsuUBIYOG5?dl=1TGA_10089
 可用流量: 901.86 GB https://f.bbydy.org/api/bby/client/subscribe?token=b0ebb5f672cc82260ff17f838bbd3b11#TG@proxyshareCN
 可用流量: 931135485.46 GB https://xship.2fa.cat/v1/subscribe?starlink=kcrJFGG_1j8a0tWbVtUL2rIc#AV%E7%84%A1%E7%A2%BCAVToday.io
-可用流量: 96408.78 GB https://www.youzizi.top/kipfel/v1?token=ec663fc648f6ced550440066abc713b3
-可用流量: 99.16 GB https://proxy.enzonic.com/sub/xeoL12MIZOHOQhS4OjWZFaCfPrlV6mtZ
+可用流量: 96308.44 GB https://www.youzizi.top/kipfel/v1?token=ec663fc648f6ced550440066abc713b3
+可用流量: 99.14 GB https://proxy.enzonic.com/sub/xeoL12MIZOHOQhS4OjWZFaCfPrlV6mtZ
 
 -- sub_list --
 
@@ -38,6 +39,7 @@ https://app.sskw.me/api/v1/client/subscribe?token=aa5105e79a1509819503158cc9bcfa
 https://base64.bigwatermelon.org/s?token=6bd2964274968fcd0e5282fec90a3aa3
 https://f.bbydy.org/api/bby/client/subscribe?token=b0ebb5f672cc82260ff17f838bbd3b11#TG@proxyshareCN
 https://getinfo.bigwatermelon.org/s?token=be2fd2a3d4ff1a568c9126c579b81df0
+https://jikun.zmxoo.xyz/subapi?token=free_QXcbIakwz2zLmGb&amp;placeholder=2026.12.26UTC8
 https://jsjc.cfd/api/v1/client/subscribe?token=06a911477d3b0db499f510c7e72d4840
 https://knjc.cfd/api/v1/client/subscribe?token=136a9b549bc24d8f2a68fb9bd3b893e4
 https://leviko-teraidery.ir:443/sub/6tWtlnGCY2P1DjZQTGao2nEDkcs3XqkvokZe
