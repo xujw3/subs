@@ -1,7 +1,7 @@
 -- play_list --
 
 可用流量: 100.0 GB https://base64.bigwatermelon.org/s?token=6bd2964274968fcd0e5282fec90a3aa3
-可用流量: 97.71 GB https://getinfo.bigwatermelon.org/s?token=b18ae9ddae55f9a7bcd06be8fed50dab
+可用流量: 95.25 GB https://getinfo.bigwatermelon.org/s?token=b18ae9ddae55f9a7bcd06be8fed50dab
 可用流量: 100.0 GB https://sub.shadowproxy66.workers.dev/sub/e7c122fa-35f6-4962-9ff4-70ab55e6fbac#ShadowProxy66
 可用流量: 1000.0 GB https://app.sskw.me/api/v1/client/subscribe?token=aa5105e79a1509819503158cc9bcfa97
 可用流量: 10000000.0 GB http://hkgoin.jyounet.com
@@ -9,21 +9,23 @@
 可用流量: 1024.0 GB http://sub.158361.xyz:8080
 可用流量: 1111.0 GB https://knjc.cfd/api/v1/client/subscribe?token=136a9b549bc24d8f2a68fb9bd3b893e4
 可用流量: 112.93 GB https://sg.738773890.xyz:2096/mhewofl20atgrgb6/rl71e4vlsrkhjwu2#dm-tg@GanGan2121
+可用流量: 1963.16 GB https://mc.jiedianxielou.workers.dev/api/v1/client/subscribe?token=22a82bc9a50b426b944bdeca4c4c2168
+可用流量: 16.76 GB https://subx.386208.xyz/s/4c21bb9d1a14eedccc840a40a91a1fcf
 可用流量: 179.31 GB https://mzyglc.xyz/api/v1/client/subscribe?token=8168d96fdc6b11666c2876070bb7a12b
-可用流量: 509.65 GB https://mc.jiedianxielou.workers.dev/api/v1/client/subscribe?token=22a82bc9a50b426b944bdeca4c4c2168
-可用流量: 18.03 GB https://subx.386208.xyz/s/4c21bb9d1a14eedccc840a40a91a1fcf
 可用流量: 200.0 GB https://jsjc.cfd/api/v1/client/subscribe?token=06a911477d3b0db499f510c7e72d4840
 可用流量: 2048.0 GB https://api.valconfig.com/sub/?access_key=2e7ecfe5bc1d8a0bbc4366b3d699829e
-可用流量: 3023960.64 GB https://leviko-teraidery.ir:443/sub/zRqUjsTnCxPDG6K74HxPmbqqFkgUIAfOzp1M
-可用流量: 4.48 GB https://freesocks.org/api/v1/sub/de89cfb80693f5dfec2e31dd91f120ca
+可用流量: 227328.0 GB https://jikun.zmxoo.xyz/subapi?token=free_5nceOk9GOoLYtIkm&amp;placeholder=1&amp;placeholder=2&amp;placeholder=3
+可用流量: 2820872.17 GB https://leviko-teraidery.ir:443/sub/zRqUjsTnCxPDG6K74HxPmbqqFkgUIAfOzp1M
+可用流量: 39.0 GB https://freesocks.org/api/v1/sub/de89cfb80693f5dfec2e31dd91f120ca
 可用流量: 8778.0 GB http://f.winniezz.top/raw/X6xsuUBIYOG5?dl=1TGA_10089
 可用流量: 49.0 GB https://liangxin.xyz/api/v1/liangxin?OwO=bb44c91bfbc10bbe208b6d977c54711f
 可用流量: 5.08 GB https://s361775d8f8.62960722.cc/UOhhFBXqmFd5KFnnrpSi5v02oWAQ/djEsNDU4NywxNzk1NzQ3NDQ5.Cl3HZhJypo-cRzahBScV9Xyqmc0cVAyj0LlIzCcj-Nw
 可用流量: 50.0 GB https://app.nextvpn.xyz/api/sub/b265ff5d5172a25b2f6eadbfac154e4991006054
 可用流量: 500.0 GB https://s0hjw1.doggygosubs.com:8443/api/v1/client/5d505ec3bed387c542fe37b4558dd927
 可用流量: 511.42 GB https://xn--9kqs1lo79d.cc/api/v1/chuixue?token=ca2a157a392883ad16f6fa763daa9c53
-可用流量: 59.01 GB https://www.edeyuan.com/s/d87abd1c08c321062891d9487aeba5fc
-可用流量: 64.27 GB https://api.baibaizy.cv/706e4a25c38bc9cf9113599a084f112e
+可用流量: 58.64 GB https://www.edeyuan.com/s/d87abd1c08c321062891d9487aeba5fc
+可用流量: 63.99 GB https://api.baibaizy.cv/706e4a25c38bc9cf9113599a084f112e
+可用流量: 70.38 GB https://fcp-prod-mci1-remnawave.freesocks.org/api/sub/bhG8pxEz7JFPvyN1
 可用流量: 97.36 GB https://proxy.enzonic.com/sub/xeoL12MIZOHOQhS4OjWZFaCfPrlV6mtZ
 可用流量: 901.86 GB https://f.bbydy.org/api/bby/client/subscribe?token=b0ebb5f672cc82260ff17f838bbd3b11#TG@proxyshareCN
 可用流量: 9216.0 GB https://xiaokun.zmxoo.xyz/subapi?token=free_PxzIWeR9KbrRJRD&amp;placeholder=AVToday.io
@@ -40,8 +42,10 @@ https://app.nextvpn.xyz/api/sub/b265ff5d5172a25b2f6eadbfac154e4991006054
 https://app.sskw.me/api/v1/client/subscribe?token=aa5105e79a1509819503158cc9bcfa97
 https://base64.bigwatermelon.org/s?token=6bd2964274968fcd0e5282fec90a3aa3
 https://f.bbydy.org/api/bby/client/subscribe?token=b0ebb5f672cc82260ff17f838bbd3b11#TG@proxyshareCN
+https://fcp-prod-mci1-remnawave.freesocks.org/api/sub/bhG8pxEz7JFPvyN1
 https://freesocks.org/api/v1/sub/de89cfb80693f5dfec2e31dd91f120ca
 https://getinfo.bigwatermelon.org/s?token=be2fd2a3d4ff1a568c9126c579b81df0
+https://jikun.zmxoo.xyz/subapi?token=free_5nceOk9GOoLYtIkm&amp;placeholder=1&amp;placeholder=2&amp;placeholder=3
 https://jsjc.cfd/api/v1/client/subscribe?token=06a911477d3b0db499f510c7e72d4840
 https://knjc.cfd/api/v1/client/subscribe?token=136a9b549bc24d8f2a68fb9bd3b893e4
 https://leviko-teraidery.ir:443/sub/zRqUjsTnCxPDG6K74HxPmbqqFkgUIAfOzp1M
